@@ -1,7 +1,7 @@
 /* ==========================================================
-   MNS Website Redesign - Starter Stylesheet (IMD318)
+   MNS Website Stylesheet (IMD318)
    Student project, not officially affiliated with MNS.
-   Put this file in /css/style.css
+
    Fonts to add in each page <head> (optional, fallbacks included):
    https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap
    ========================================================== */
@@ -216,6 +216,8 @@ a:hover { color: var(--forest-dark); }
   border-left: 5px solid var(--leaf);
   border-radius: var(--radius);
   padding: var(--space-3);
+  text-align: justify;
+ 
   display: flex;
   flex-direction: column;
   height: 100%; 
