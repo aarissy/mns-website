@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Malaysian Nature Society (Student Project)</title>
+  <meta name="description" content="Contact details and enquiry form for the Malaysian Nature Society student website project.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">MNS <span class="visually-hidden">Malaysian Nature Society, </span>Student Project</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="get-involved.html">Get involved</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <h1>Contact us</h1>
+        <p>Questions about membership, volunteering or school visits? Use the details below or the enquiry form.</p>
+
+        <div class="grid grid--2">
+
+          <div>
+            <h2>MNS headquarters</h2>
+            <address>
+              Malaysian Nature Society<br>
+              JKR 641, Jalan Kelantan,<br>
+              Bukit Persekutuan,<br>
+              50480 Kuala Lumpur, Malaysia
+            </address>
+            <p>Phone: <a href="tel:+60322879422">03-2287 9422</a><br>
+               Email: <a href="mailto:mns@mns.org.my">mns@mns.org.my</a></p>
+            <p>Please check these details on the <a href="https://mns.my" target="_blank" rel="noopener">official MNS website (opens in a new tab)</a> before relying on them.</p>
+          </div>
+
+          <div>
+            <h2>Enquiry form</h2>
+            <p class="form-note">Demo form for a student project. Your message is not sent anywhere. To contact MNS, use the details on this page.</p>
+
+            <form id="enquiry-form" action="#" method="post">
+              <div class="form-group">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone number (optional)</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9+\-\s]{9,15}" title="Use 9 to 15 digits, spaces, + or -">
+              </div>
+
+              <div class="form-group">
+                <label for="topic">I am enquiring about</label>
+                <select id="topic" name="topic" required>
+                  <option value="">Choose a topic</option>
+                  <option value="membership">Membership</option>
+                  <option value="volunteer">Volunteering or internships</option>
+                  <option value="school">School or group visit</option>
+                  <option value="media">Media enquiry</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" minlength="10" required></textarea>
+              </div>
+
+              <button class="btn" type="submit">Send enquiry</button>
+              <p id="form-status" role="status" class="form-note"></p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container grid grid--3">
+      <div>
+        <h2>Malaysian Nature Society</h2>
+        <address>
+          JKR 641, Jalan Kelantan,<br>
+          Bukit Persekutuan,<br>
+          50480 Kuala Lumpur
+        </address>
+      </div>
+      <div>
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Official site</h2>
+        <p><a href="https://mns.my" target="_blank" rel="noopener">Visit mns.my (opens in a new tab)</a></p>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-note">This is a student project for IMD318 and is not officially affiliated with the Malaysian Nature Society. Images and content sources are credited in the README.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Demo behaviour: show a clear message instead of pretending to send data.
+    // Browser validation (required, type=email, pattern, minlength) runs first.
+    (function () {
+      var form = document.getElementById("enquiry-form");
+      var status = document.getElementById("form-status");
+      if (!form || !status) return;
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        status.textContent = "Thank you. This is a demo form, so your message was not sent. Please use the contact details on this page.";
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>

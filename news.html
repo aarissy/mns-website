@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News | Malaysian Nature Society (Student Project)</title>
+  <meta name="description" content="News and events from the Malaysian Nature Society.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">MNS <span class="visually-hidden">Malaysian Nature Society, </span>Student Project</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="news.html" aria-current="page">News</a></li>
+          <li><a href="get-involved.html">Get involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-header">
+      <div class="container">
+        <h1>News and events</h1>
+        <p>Short summaries of recent activity. Full stories are on the official site.</p>
+      </div>
+    </div>
+    <section class="section">
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter news by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="Events" aria-pressed="false">Events</button>
+          <button type="button" class="filter-btn" data-filter="Conservation" aria-pressed="false">Conservation</button>
+          <button type="button" class="filter-btn" data-filter="Publications" aria-pressed="false">Publications</button>
+        </div>
+        <div class="grid grid--2" id="news-list">
+          <article class="card" data-category="Events"><span class="badge">Events</span><h3>Raptor Watch 2025</h3><p>MNS announced Raptor Watch for 8 and 9 March 2025. Add your own short summary here.</p><p class="meta">March 2025</p></article>
+          <article class="card" data-category="Events"><span class="badge">Events</span><h3>Generali Malaysia Run 2024</h3><p>MNS was chosen as a beneficiary of the inaugural run. Summarise in your own words.</p><p class="meta">2024</p></article>
+          <article class="card" data-category="Conservation"><span class="badge">Conservation</span><h3>Young Environmental Research Grant</h3><p>MNS supports young researchers through the YERG initiative. Add a short summary.</p><p class="meta">See mns.my</p></article>
+          <article class="card" data-category="Publications"><span class="badge">Publications</span><h3>Malaysian Naturalist</h3><p>MNS publishes the Malaysian Naturalist and the Malayan Nature Journal. Describe each briefly.</p><p class="meta">Ongoing</p></article>
+        </div>
+        <p>Read full stories on the <a href="https://mns.my" target="_blank" rel="noopener">official MNS site (opens in a new tab)</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container grid grid--3">
+      <div>
+        <h2>Malaysian Nature Society</h2>
+        <address>JKR 641, Jalan Kelantan,<br>Bukit Persekutuan,<br>50480 Kuala Lumpur</address>
+      </div>
+      <div>
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Official site</h2>
+        <p><a href="https://mns.my" target="_blank" rel="noopener">Visit mns.my (opens in a new tab)</a></p>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-note">This is a student project for IMD318 and is not officially affiliated with the Malaysian Nature Society. Images and content sources are credited in the README.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
