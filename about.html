@@ -1,102 +1,497 @@
-<!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About | Malaysian Nature Society (Student Project)</title>
-  <meta name="description" content="History, mission and branches of the Malaysian Nature Society.">
-  <script>document.documentElement.classList.add("js");</script>
-  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap">
-  <link rel="stylesheet" href="css/style.css">
+    <title>About | Malaysian Nature Society (Student Project)</title>
+
+    <style>
+        /* BASIC PAGE SETTINGS */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222222;
+            background-color: #f7f4ec;
+            line-height: 1.7;
+        }
+
+        a {
+            color: #2e5e3e;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* NAVIGATION BAR */
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #d9d4c5;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .navbar {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            min-height: 82px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .logo {
+            color: #2e5e3e;
+            font-size: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            line-height: 1.2;
+            white-space: nowrap;
+        }
+
+        .logo span {
+            display: block;
+            color: #666666;
+            font-size: 10px;
+            font-weight: normal;
+            letter-spacing: 1px;
+            margin-top: 5px;
+        }
+
+        nav ul {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            flex-wrap: wrap;
+            gap: 8px 24px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            display: block;
+            padding: 10px 0;
+            color: #222222;
+            font-size: 13px;
+            font-weight: bold;
+            text-decoration: none;
+            border-bottom: 3px solid transparent;
+            transition: color 0.2s, border-color 0.2s;
+        }
+
+        nav a:hover {
+            color: #6ba368;
+            border-bottom-color: #6ba368;
+        }
+
+        nav a.active {
+            color: #2e5e3e;
+            border-bottom-color: #6ba368;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 90px 0;
+            color: #ffffff;
+            background: linear-gradient(120deg, #1f4229, #2e5e3e);
+        }
+
+        .hero small {
+            color: #c5dfbd;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            max-width: 700px;
+            margin: 15px 0;
+            font-size: 52px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: 0;
+            color: #edf2e9;
+            font-size: 17px;
+        }
+
+        /* CONTENT SECTIONS */
+        .section {
+            padding: 75px 0;
+        }
+
+        .section h2 {
+            margin: 0 0 20px;
+            color: #1f4229;
+            font-size: 30px;
+        }
+
+        .section p {
+            color: #55584f;
+        }
+
+        .story {
+            display: grid;
+            grid-template-columns: 0.7fr 1.8fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .story-year {
+            color: #6ba368;
+            font-size: 68px;
+            font-weight: bold;
+            line-height: 1;
+        }
+
+        .story-label {
+            display: block;
+            margin-top: 12px;
+            color: #8a4a15;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* MISSION CARDS */
+        .mission-section {
+            background-color: #eeebdf;
+        }
+
+        .mission-intro {
+            max-width: 760px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            padding: 28px;
+            background-color: #ffffff;
+            border-top: 4px solid #6ba368;
+            border-radius: 4px;
+        }
+
+        .card h3 {
+            margin: 12px 0 8px;
+            color: #2e5e3e;
+            font-size: 20px;
+        }
+
+        .card p {
+            margin-bottom: 0;
+            font-size: 14px;
+        }
+
+        .card-number {
+            color: #a85a1c;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        /* MILESTONES */
+        .timeline {
+            max-width: 850px;
+            margin: 35px 0 20px 8px;
+            padding-left: 28px;
+            border-left: 2px solid #b7c8ad;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 35px;
+            padding-left: 18px;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            top: 7px;
+            left: -36px;
+            width: 12px;
+            height: 12px;
+            background-color: #6ba368;
+            border: 3px solid #f7f4ec;
+            border-radius: 50%;
+            box-shadow: 0 0 0 1px #6ba368;
+        }
+
+        .timeline-year {
+            color: #a85a1c;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .timeline-item h3 {
+            margin: 7px 0;
+            color: #1f4229;
+            font-size: 19px;
+        }
+
+        .timeline-item p {
+            margin: 0;
+        }
+
+        .source {
+            margin-top: 25px;
+            font-size: 13px;
+        }
+
+        .source a {
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 50px 0 20px;
+            color: #ffffff;
+            background-color: #1f4229;
+        }
+
+        .footer-columns {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 35px;
+        }
+
+        footer h2 {
+            margin-top: 0;
+            color: #ffffff;
+            font-size: 18px;
+        }
+
+        footer p,
+        footer address,
+        footer li {
+            color: #e2eadd;
+            font-size: 13px;
+            font-style: normal;
+        }
+
+        footer ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        footer li {
+            margin-bottom: 7px;
+        }
+
+        footer a {
+            color: #d5e6ce;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .footer-note {
+            margin-top: 35px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 12px;
+        }
+
+        /* MOBILE LAYOUT */
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 15px 0;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+            }
+
+            nav {
+                width: 100%;
+            }
+
+            nav ul {
+                justify-content: flex-start;
+                gap: 5px 18px;
+            }
+
+            .hero {
+                padding: 65px 0;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .section {
+                padding: 55px 0;
+            }
+
+            .story,
+            .cards,
+            .footer-columns {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .story-year {
+                font-size: 52px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">MNS <span class="visually-hidden">Malaysian Nature Society, </span>Student Project</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" aria-current="page">About</a></li>
-          <li><a href="programmes.html">Programmes</a></li>
-          <li><a href="news.html">News</a></li>
-          <li><a href="get-involved.html">Get involved</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-  <main id="main">
-    <div class="page-header">
-      <div class="container">
-        <h1>About MNS</h1>
-        <p>A voluntary, membership-based society for the study, appreciation and conservation of Malaysia's natural heritage.</p>
-      </div>
-    </div>
-    <section class="section">
-      <div class="container">
-        <h2>Our story</h2>
-        <p>The Malaysian Nature Society (Persatuan Pencinta Alam Malaysia) began in 1940 with the publication of the Malayan Nature Journal. It is widely described as the oldest scientific, non-government nature conservation organisation in Malaysia.</p>
-        <p>Members take part in talks, excursions and local conservation projects through a network of state branches, supported by a secretariat in Kuala Lumpur.</p>
-      </div>
-    </section>
-    <section class="section section--tint">
-      <div class="container">
-        <h2>Mission</h2>
-        <p>To promote the study, appreciation and conservation of Malaysia's natural heritage, with a focus on biological diversity and sustainable development.</p>
-        <div class="grid grid--3">
-          <article class="card"><h3>Study</h3><p>Research and publications such as the Malayan Nature Journal and Malaysian Naturalist.</p></article>
-          <article class="card"><h3>Appreciation</h3><p>Talks, excursions and special interest groups for birdwatching, photography and trekking.</p></article>
-          <article class="card"><h3>Conservation</h3><p>Campaigns and local projects that help protect habitats and wildlife.</p></article>
+    <!-- NAVIGATION BAR -->
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">
+                MNS
+                <span>Malaysian Nature Society</span>
+            </a>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active" aria-current="page">About</a></li>
+                    <li><a href="programmes.html">Programmes</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="get-involved.html">Get involved</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-      </div>
-    </section>
-    <section class="section">
-      <div class="container">
-        <h2>Milestones</h2>
-        <div class="table-wrap">
-          <table>
-            <caption>Selected milestones in MNS history</caption>
-            <thead><tr><th scope="col">Year</th><th scope="col">Milestone</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">1940</th><td>The society is founded with the first Malayan Nature Journal.</td></tr>
-              <tr><th scope="row">1991</th><td>The Singapore branch becomes the independent Nature Society (Singapore).</td></tr>
-              <tr><td colspan="2">Add more milestones from the Milestones page on mns.my, written in your own words.</td></tr>
-            </tbody>
-          </table>
+    </header>
+
+    <main>
+        <!-- ABOUT MNS -->
+        <section class="hero">
+            <div class="container">
+                <small>Malaysian Nature Society</small>
+                <h1>About MNS</h1>
+                <p>A voluntary, membership-based society for the study, appreciation and conservation of Malaysia's natural heritage.</p>
+            </div>
+        </section>
+
+        <!-- OUR STORY -->
+        <section class="section">
+            <div class="container story">
+                <div>
+                    <div class="story-year">1940</div>
+                    <span class="story-label">Our beginning</span>
+                </div>
+
+                <div>
+                    <h2>Our story</h2>
+                    <p>The Malaysian Nature Society (Persatuan Pencinta Alam Malaysia) began in 1940 with the publication of the Malayan Nature Journal. It is widely described as the oldest scientific, non-government nature conservation organisation in Malaysia.</p>
+                    <p>Members take part in talks, excursions and local conservation projects through a network of state branches, supported by a secretariat in Kuala Lumpur.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MISSION -->
+        <section class="section mission-section">
+            <div class="container">
+                <div class="mission-intro">
+                    <h2>Mission</h2>
+                    <p>To promote the study, appreciation and conservation of Malaysia's natural heritage, with a focus on biological diversity and sustainable development.</p>
+                </div>
+
+                <div class="cards">
+                    <article class="card">
+                        <span class="card-number">01</span>
+                        <h3>Study</h3>
+                        <p>Research and publications such as the Malayan Nature Journal and Malaysian Naturalist.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="card-number">02</span>
+                        <h3>Appreciation</h3>
+                        <p>Talks, excursions and special interest groups for birdwatching, photography and trekking.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="card-number">03</span>
+                        <h3>Conservation</h3>
+                        <p>Campaigns and local projects that help protect habitats and wildlife.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- MILESTONES -->
+        <section class="section">
+            <div class="container">
+                <h2>Milestones</h2>
+                <p>Selected milestones in MNS history</p>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">1940</div>
+                        <h3>Milestone</h3>
+                        <p>The society is founded with the first Malayan Nature Journal.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">1991</div>
+                        <h3>Milestone</h3>
+                        <p>The Singapore branch becomes the independent Nature Society (Singapore).</p>
+                    </div>
+                </div>
+
+                <p>Add more milestones from the Milestones page on mns.my, written in your own words.</p>
+                <p class="source">Source: <a href="https://mns.my" target="_blank" rel="noopener">mns.my</a> and public reference pages.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-columns">
+                <div>
+                    <h2>Malaysian Nature Society</h2>
+                    <address>
+                        JKR 641, Jalan Kelantan,<br>
+                        Bukit Persekutuan,<br>
+                        50480 Kuala Lumpur
+                    </address>
+                </div>
+
+                <div>
+                    <h2>Quick links</h2>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="programmes.html">Programmes</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2>Official site</h2>
+                    <p><a href="https://mns.my" target="_blank" rel="noopener">Visit mns.my (opens in a new tab)</a></p>
+                </div>
+            </div>
+
+            <p class="footer-note">This is a student project for IMD318 and is not officially affiliated with the Malaysian Nature Society. Images and content sources are credited in the README.</p>
         </div>
-        <p>Source: <a href="https://mns.my" target="_blank" rel="noopener">mns.my</a> and public reference pages.</p>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <div class="container grid grid--3">
-      <div>
-        <h2>Malaysian Nature Society</h2>
-        <address>JKR 641, Jalan Kelantan,<br>Bukit Persekutuan,<br>50480 Kuala Lumpur</address>
-      </div>
-      <div>
-        <h2>Quick links</h2>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="programmes.html">Programmes</a></li>
-          <li><a href="news.html">News</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Official site</h2>
-        <p><a href="https://mns.my" target="_blank" rel="noopener">Visit mns.my (opens in a new tab)</a></p>
-      </div>
-    </div>
-    <div class="container">
-      <p class="footer-note">This is a student project for IMD318 and is not officially affiliated with the Malaysian Nature Society. Images and content sources are credited in the README.</p>
-    </div>
-  </footer>
-  <script src="js/main.js"></script>
+    </footer>
+
 </body>
 </html>
