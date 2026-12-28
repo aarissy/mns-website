@@ -58,7 +58,7 @@ h2 { font-size: clamp(1.4rem, 3.5vw, 1.9rem); }
 h3 { font-size: 1.2rem; }
 
 p, ul, ol { margin: 0 0 var(--space-2); }
-p, li { max-width: 68ch; }
+p, li { max-width: none; }
 
 a { color: var(--forest); text-underline-offset: 3px; }
 a:hover { color: var(--forest-dark); }
