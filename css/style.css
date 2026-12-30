@@ -225,11 +225,12 @@ a:hover { color: var(--forest-dark); }
 
 /* Parks and Centres image sizing */
 .park-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: var(--radius);
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--radius);
+  margin-bottom: var(--space-2);
 }
 .card h3 { margin-bottom: var(--space-1); }
 .card img { border-radius: var(--radius); margin-bottom: var(--space-2); }
@@ -372,6 +373,7 @@ input:user-invalid, textarea:user-invalid, select:user-invalid { border-color: #
   border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
 .footer-bottom p { margin: 0; }
+
 /* Programmes footer bottom row */
 .programmes-page .news-footer-bottom {
   border-top: 1px solid #ffffff30;
@@ -379,6 +381,7 @@ input:user-invalid, textarea:user-invalid, select:user-invalid { border-color: #
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  align-items: center;
   gap: var(--space-2);
 }
 
