@@ -326,3 +326,41 @@ input:user-invalid, textarea:user-invalid, select:user-invalid { border-color: #
 .filter-btn { font: inherit; font-weight: 600; padding: 0.5rem 1rem; border: 2px solid var(--forest); border-radius: 999px; background: var(--white); color: var(--forest); cursor: pointer; }
 .filter-btn:hover { background: var(--cream); }
 .filter-btn.is-active { background: var(--forest); color: var(--white); }
+
+/* ---------- 16. Header, home page and footer additions ---------- */
+
+/* Menu button stays on the right on mobile */
+.header-inner .nav-toggle { margin-left: auto; }
+
+/* Home hero */
+.hero-grid { display: grid; gap: var(--space-4); align-items: center; }
+.hero-grid img { border-radius: var(--radius); }
+
+@media (min-width: 48em) {
+  .hero-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* Home card images */
+.card .card-img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.card > a { margin-top: auto; }
+
+/* Call to action */
+.cta { background: var(--forest); color: var(--white); text-align: center; }
+.cta h2 { color: var(--white); }
+
+/* Footer */
+.site-footer { margin-top: 0; }
+.site-footer h2,
+.site-footer h3 { color: var(--white); font-size: 1.25rem; }
+.site-footer li { margin-bottom: 0.3rem; }
+.footer-grid { gap: var(--space-4); }
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+.footer-bottom p { margin: 0; }

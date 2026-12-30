@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Home | Malaysian Nature Society</title>
-
   <meta name="description" content="Discover, appreciate and protect Malaysia's natural heritage with the Malaysian Nature Society since 1940.">
 
   <script>
@@ -14,24 +12,24 @@
   </script>
 
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body id="top">
 
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <!-- HEADER -->
   <header class="site-header">
-    <div class="container header-row">
+    <div class="container header-inner">
 
       <a class="logo" href="index.html">
         <img src="images/logo.svg" alt="" width="32" height="32">
-        MNS
-        <span>Malaysian Nature Society</span>
+        Malaysian Nature Society
       </a>
 
-      <button class="menu-toggle" type="button"
+      <button class="nav-toggle" type="button"
         aria-expanded="false" aria-controls="site-nav">
         Menu
       </button>
@@ -50,7 +48,6 @@
     </div>
   </header>
 
-
   <main id="main">
 
     <!-- HERO SECTION -->
@@ -59,221 +56,175 @@
 
         <div>
           <p>DISCOVER · APPRECIATE · CONSERVE</p>
-
           <h1>Protecting Nature, Protecting Our Home.</h1>
-
           <p>
             Since 1940, the Malaysian Nature Society has worked
             to study, appreciate and conserve Malaysia's natural
             heritage. Join us in protecting the beauty of nature.
           </p>
 
-          <div class="actions">
-            <a class="button" href="get-involved.html">
-              Join as a Member
-            </a>
-
-            <a class="button button-outline" href="programmes.html">
-              Explore Programmes
-            </a>
+          <div class="btn-row">
+            <a class="btn" href="get-involved.html">Join as a Member</a>
+            <a class="btn btn--outline" href="programmes.html">Explore Programmes</a>
           </div>
         </div>
 
         <div>
-          <img
-            src="images/hero-forest.jpg.jpg"
+          <img src="images/hero-forest.jpg.jpg"
             alt="Green forest landscape representing Malaysia's natural heritage">
         </div>
 
       </div>
     </section>
 
-
     <!-- WHAT WE DO -->
     <section class="section">
       <div class="container">
 
         <h2>What We Do</h2>
-
         <p>
           Discover how the Malaysian Nature Society contributes
           to protecting the environment and promoting appreciation
           of Malaysia's natural heritage.
         </p>
 
-        <div class="cards">
+        <div class="grid grid--3">
 
           <article class="card">
-            <img
-              src="images/conservation.jpg"
-              alt="People planting a young tree">
-
+            <img class="card-img" src="images/conservation.jpg" alt="People planting a young tree">
             <h3>Conservation</h3>
-
             <p>
               Protecting natural habitats and wildlife while
               encouraging communities to participate in
               environmental conservation.
             </p>
-
-            <a href="programmes.html">
-              Explore Conservation
-            </a>
+            <a href="programmes.html">Explore Conservation</a>
           </article>
 
-
           <article class="card">
-            <img
-              src="images/education.jpg"
-              alt="Environmental education activity">
-
+            <img class="card-img" src="images/education.jpg" alt="Environmental education activity">
             <h3>Environmental Education</h3>
-
             <p>
               Encouraging students and communities to understand
               nature through environmental learning and awareness
               activities.
             </p>
-
-            <a href="programmes.html">
-              Explore Education
-            </a>
+            <a href="programmes.html">Explore Education</a>
           </article>
 
-
           <article class="card">
-            <img
-              src="images/nature-park.jpg"
-              alt="Natural park surrounded by greenery">
-
+            <img class="card-img" src="images/nature-park.jpg" alt="Natural park surrounded by greenery">
             <h3>Nature Parks and Centres</h3>
-
             <p>
               Bringing people closer to nature through places
               such as Kuala Selangor Nature Park.
             </p>
-
-            <a href="programmes.html#centres">
-              Discover Our Centres
-            </a>
+            <a href="programmes.html#centres">Discover Our Centres</a>
           </article>
 
         </div>
       </div>
     </section>
 
-
     <!-- NEWS HIGHLIGHTS -->
-    <section class="section section-tint">
+    <section class="section section--tint">
       <div class="container">
 
         <h2>News Highlights</h2>
-
         <p>
           Stay informed about nature, conservation and activities
           related to the Malaysian Nature Society.
         </p>
 
-        <div class="cards">
+        <div class="grid grid--2">
 
           <article class="card">
             <h3>Raptor Watch</h3>
-
             <p>
               Discover the importance of migratory birds and
               learn more about conservation efforts through
               MNS activities.
             </p>
-
             <a href="news.html">Read More</a>
           </article>
 
-
           <article class="card">
             <h3>Nature and Conservation Updates</h3>
-
             <p>
               Explore the latest updates, announcements and
               activities related to environmental protection
               and nature appreciation.
             </p>
-
             <a href="news.html">Read More</a>
           </article>
 
         </div>
 
-        <p>
-          <a class="button" href="news.html">
-            View All News
-          </a>
-        </p>
+        <div class="btn-row">
+          <a class="btn" href="news.html">View All News</a>
+        </div>
 
       </div>
     </section>
 
-
     <!-- CALL TO ACTION -->
     <section class="section cta">
       <div class="container">
-
         <h2>Help Care for Malaysia's Nature</h2>
-
         <p>
           Become a member, volunteer or support conservation
           initiatives. Every contribution can make a difference
           in protecting our natural heritage.
         </p>
-
-        <a class="button button-light" href="get-involved.html">
-          Get Involved
-        </a>
-
+        <a class="btn" href="get-involved.html">Get Involved</a>
       </div>
     </section>
 
   </main>
 
-
   <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
 
-      <h2>Malaysian Nature Society</h2>
+      <div class="grid grid--3 footer-grid">
 
-      <address>
-        JKR 641, Jalan Kelantan,<br>
-        Bukit Persekutuan,<br>
-        50480 Kuala Lumpur
-      </address>
+        <div>
+          <h2>Malaysian Nature Society</h2>
+          <p>
+            Protecting Malaysia's natural heritage through
+            conservation, education and community engagement.
+          </p>
+          <a class="btn btn--outline" href="contact.html">Contact us →</a>
+        </div>
 
-      <p>Phone: 03-2287 9422</p>
+        <div>
+          <h3>Explore MNS</h3>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="programmes.html">Programmes</a></li>
+            <li><a href="get-involved.html">Get involved</a></li>
+            <li><a href="news.html">News &amp; Events</a></li>
+          </ul>
+        </div>
 
-      <h3>Quick Links</h3>
+        <div>
+          <h3>Headquarters</h3>
+          <address>
+            JKR 641, Jalan Kelantan,<br>
+            Bukit Persekutuan,<br>
+            50480 Kuala Lumpur, Malaysia.
+          </address>
+        </div>
 
-      <ul>
-        <li><a href="about.html">About</a></li>
-        <li><a href="programmes.html">Programmes</a></li>
-        <li><a href="news.html">News</a></li>
-        <li><a href="get-involved.html">Get Involved</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+      </div>
 
-      <p>
-        <a href="https://mns.my" target="_blank" rel="noopener">
-          Visit the Official MNS Website
-        </a>
-      </p>
-
-      <p class="footer-note">
-        This is a student project for IMD318 and is not officially
-        affiliated with the Malaysian Nature Society. Images and
-        content sources are credited in the README.
-      </p>
+      <div class="footer-bottom">
+        <p>IMD318 student project. Not officially affiliated with the Malaysian Nature Society.</p>
+        <a href="#top">Back to top ↑</a>
+      </div>
 
     </div>
   </footer>
-
 
   <script src="js/main.js"></script>
 
