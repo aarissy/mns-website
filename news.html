@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>News | Malaysian Nature Society (Student Project)</title>
+  <title>News &amp; Events | Malaysian Nature Society</title>
   <meta name="description" content="News and events from the Malaysian Nature Society.">
   <script>document.documentElement.classList.add("js");</script>
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
@@ -11,12 +11,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/news.css">
 </head>
-<body>
+<body class="news-page" id="page-top">
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">MNS <span class="visually-hidden">Malaysian Nature Society, </span>Student Project</a>
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">Malaysian Nature Society</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <ul>
@@ -30,55 +31,144 @@
       </nav>
     </div>
   </header>
-  <main id="main">
-    <div class="page-header">
+  <main id="main" class="news-main">
+    <section class="hero news-hero" aria-labelledby="news-hero-heading">
       <div class="container">
-        <h1>News and events</h1>
-        <p>Short summaries of recent activity. Full stories are on the official site.</p>
+        <nav class="news-breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true"> / </span><span aria-current="page">News</span></nav>
+        <h1 id="news-hero-heading">News &amp; Events</h1>
+        <p>Discover the latest conservation news, nature events and updates from the Malaysian Nature Society.</p>
+        <a class="btn" href="#news-heading">Explore news <span aria-hidden="true">↓</span></a>
       </div>
-    </div>
-    <section class="section">
-      <div class="container">
-        <div class="filters" role="group" aria-label="Filter news by category">
-          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
-          <button type="button" class="filter-btn" data-filter="Events" aria-pressed="false">Events</button>
-          <button type="button" class="filter-btn" data-filter="Conservation" aria-pressed="false">Conservation</button>
-          <button type="button" class="filter-btn" data-filter="Publications" aria-pressed="false">Publications</button>
-        </div>
-        <div class="grid grid--2" id="news-list">
-          <article class="card" data-category="Events"><span class="badge">Events</span><h3>Raptor Watch 2025</h3><p>MNS announced Raptor Watch for 8 and 9 March 2025. Add your own short summary here.</p><p class="meta">March 2025</p></article>
-          <article class="card" data-category="Events"><span class="badge">Events</span><h3>Generali Malaysia Run 2024</h3><p>MNS was chosen as a beneficiary of the inaugural run. Summarise in your own words.</p><p class="meta">2024</p></article>
-          <article class="card" data-category="Conservation"><span class="badge">Conservation</span><h3>Young Environmental Research Grant</h3><p>MNS supports young researchers through the YERG initiative. Add a short summary.</p><p class="meta">See mns.my</p></article>
-          <article class="card" data-category="Publications"><span class="badge">Publications</span><h3>Malaysian Naturalist</h3><p>MNS publishes the Malaysian Naturalist and the Malayan Nature Journal. Describe each briefly.</p><p class="meta">Ongoing</p></article>
-        </div>
-        <p>Read full stories on the <a href="https://mns.my" target="_blank" rel="noopener">official MNS site (opens in a new tab)</a>.</p>
+    </section>
+    <section class="container section news-section" aria-labelledby="news-heading">
+      <div class="news-section-heading">
+        <div><h2 id="news-heading">Latest news</h2><p>Browse selected announcements and events from 2026.</p></div>
       </div>
+      <div class="news-tools" id="news-tools" hidden>
+        <div class="news-filter-group">
+          <span class="news-field-label">Category</span>
+          <div class="news-filters" role="group" aria-label="Filter news by category">
+            <button class="filter-btn is-active" type="button" data-news-filter="all" aria-pressed="true">All news</button>
+            <button class="filter-btn" type="button" data-news-filter="events" aria-pressed="false">Events</button>
+            <button class="filter-btn" type="button" data-news-filter="meetings" aria-pressed="false">Meetings</button>
+            <button class="filter-btn" type="button" data-news-filter="announcements" aria-pressed="false">Announcements</button>
+          </div>
+        </div>
+        <div class="news-search">
+          <label class="news-field-label" for="news-search">Search news</label>
+          <div class="news-search-field"><input id="news-search" type="search" placeholder="Search by keyword…" autocomplete="off"></div>
+        </div>
+        <div class="news-sort">
+          <label class="news-field-label" for="news-sort">Sort by</label>
+          <select id="news-sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select>
+        </div>
+        <div class="news-results">
+          <p class="meta" id="news-count" role="status"></p>
+          <button class="news-clear" id="news-clear" type="button" hidden>Clear filters</button>
+        </div>
+      </div>
+      <div class="grid grid--3 news-grid" id="news-list">
+        <article class="card news-card news-featured" data-news-category="events" data-feature-story="true">
+          <div class="news-image">
+            <img src="images/news/pesta-sayap.jpg" alt="Pesta Sayap 2026 event image" loading="eager" decoding="async">
+            <span class="news-photo-caption" hidden>Photo unavailable</span>
+          </div>
+          <div class="news-card-body">
+            <div class="meta news-meta"><span class="badge">Events</span><time datetime="2026-09-20">20 September 2026</time></div>
+            <p class="news-feature-label">Featured story</p>
+            <h3>Pesta Sayap 2026 is Back</h3>
+            <p>MNS announced the Festival of Wings for 10 October 2026 at Kuala Selangor Nature Park, bringing families, students and nature enthusiasts together to explore nature.</p>
+            <details class="news-story">
+              <summary class="btn">Read more</summary>
+              <div class="news-story-extra">
+                <p>The announcement described the festival as a chance for people of different ages to spend time outdoors and build a closer connection with the natural environment. MNS indicated that additional activities would be announced closer to the event.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+        <article class="card news-card" data-news-category="announcements">
+          <div class="news-image">
+            <img src="images/news/official-statement.jpg" alt="Malaysian Nature Society official statement image" loading="lazy" decoding="async">
+            <span class="news-photo-caption" hidden>Photo unavailable</span>
+          </div>
+          <div class="news-card-body">
+            <div class="meta news-meta"><span class="badge">Announcements</span><time datetime="2026-08-24">24 August 2026</time></div>
+            <h3>Official Statement from the Malaysian Nature Society</h3>
+            <p>MNS released a statement reaffirming its commitment to conservation and confirming that its conservation programmes would continue.</p>
+            <details class="news-story">
+              <summary class="btn">Read more</summary>
+              <div class="news-story-extra">
+                <p>The society emphasised that its environmental work was sustained by its staff, members, volunteers and partners. It reaffirmed its focus on protecting biodiversity and habitats, supporting scientific research and promoting environmental education and community participation.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+        <article class="card news-card" data-news-category="meetings">
+          <div class="news-image">
+            <img src="images/news/agm.jpg" alt="79th MNS AGM announcement image" loading="lazy" decoding="async">
+            <span class="news-photo-caption" hidden>Photo unavailable</span>
+          </div>
+          <div class="news-card-body">
+            <div class="meta news-meta"><span class="badge">Meetings</span><time datetime="2026-07-30">30 July 2026</time></div>
+            <h3>79th MNS Annual General Meeting</h3>
+            <p>The society announced its 79th AGM for 26 September 2026 at Teedo Hotel, Kuala Lumpur, with supporting documents available in the original notice.</p>
+            <details class="news-story">
+              <summary class="btn">Read more</summary>
+              <div class="news-story-extra">
+                <p>The meeting was scheduled to begin at 10:00 AM. Members were provided with downloadable materials to prepare for the meeting, including official notices and supporting documents.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+        <article class="card news-card" data-news-category="meetings">
+          <div class="news-image">
+            <img src="images/news/branch-agm.jpg" alt="MNS branch AGM announcement image" loading="lazy" decoding="async">
+            <span class="news-photo-caption" hidden>Photo unavailable</span>
+          </div>
+          <div class="news-card-body">
+            <div class="meta news-meta"><span class="badge">Meetings</span><time datetime="2026-06-10">10 June 2026</time></div>
+            <h3>Save the Date! Branch AGMs</h3>
+            <p>MNS published a notice inviting members to attend their respective branch annual general meetings.</p>
+            <details class="news-story">
+              <summary class="btn">Read more</summary>
+              <div class="news-story-extra">
+                <p>The branch meetings were announced for July 2026, giving members opportunities to review achievements, discuss future plans and share feedback. Members were asked to register with their branch secretary and submit any issues for discussion in writing at least seven days in advance.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+      </div>
+      <div class="news-empty" id="news-empty" hidden><h3>No matching stories</h3><p>Try a different keyword or category.</p><button class="btn" type="button" id="news-reset">Clear filters</button></div>
     </section>
   </main>
   <footer class="site-footer">
     <div class="container grid grid--3">
       <div>
         <h2>Malaysian Nature Society</h2>
-        <address>JKR 641, Jalan Kelantan,<br>Bukit Persekutuan,<br>50480 Kuala Lumpur</address>
+        <p>Protecting Malaysia’s natural heritage through conservation, education and community engagement.</p>
+        <a class="btn btn--outline" href="contact.html">Contact us <span aria-hidden="true">→</span></a>
       </div>
       <div>
-        <h2>Quick links</h2>
+        <h2>Explore MNS</h2>
         <ul>
-          <li><a href="about.html">About</a></li>
+          <li><a href="about.html">About us</a></li>
           <li><a href="programmes.html">Programmes</a></li>
-          <li><a href="news.html">News</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="get-involved.html">Get involved</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
         </ul>
       </div>
       <div>
-        <h2>Official site</h2>
-        <p><a href="https://mns.my" target="_blank" rel="noopener">Visit mns.my (opens in a new tab)</a></p>
+        <h2>Headquarters</h2>
+        <address>JKR 641, Jalan Kelantan,<br>Bukit Persekutuan,<br>50480 Kuala Lumpur, Malaysia.</address>
       </div>
     </div>
-    <div class="container">
-      <p class="footer-note">This is a student project for IMD318 and is not officially affiliated with the Malaysian Nature Society. Images and content sources are credited in the README.</p>
+    <div class="container footer-note news-footer-bottom">
+      <p>IMD318 student project. Not officially affiliated with the Malaysian Nature Society.</p>
+      <a href="#page-top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
   <script src="js/main.js"></script>
+  <script src="js/news.js"></script>
 </body>
 </html>
+
