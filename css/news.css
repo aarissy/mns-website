@@ -219,15 +219,15 @@
   margin-bottom: 13px;
 }
 .news-page .news-meta .badge {
-  background: #e5edde;
-  color: var(--forest-dark);
+  background: var(--leaf);
+  color: var(--charcoal);
   margin: 0;
   font-weight: 700;
   font-size: .78rem;
   padding: 4px 10px;
 }
-.news-page [data-news-category="meetings"] .badge { background: #f2e8d8; color: #754318; }
-.news-page [data-news-category="announcements"] .badge { background: #e7eadf; color: #354a37; }
+.news-page [data-news-category="meetings"] .badge { background: var(--cream); color: var(--earth-dark); }
+.news-page [data-news-category="announcements"] .badge { background: var(--line); color: var(--forest-dark); }
 .news-page .news-card h3 {
   font-size: 1.34rem;
   color: var(--forest-dark);
