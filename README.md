@@ -1,1 +1,165 @@
-# mns-website
+
+# Malaysian Nature Society Website Redesign
+
+**Course:** IMD318 – Introduction to Web Content Management and Design  
+**Assessment:** Group Assignment – Corporate Website Design, Development and Deployment  
+**Group Name:** [Malaysian Nature Society]  
+**Live Website:** [NANTI MASUKKAN AFTER DAN DEPLOY]  
+**GitHub Repository:** [THIS ONE OSO]
+
+> This website is a student project developed for the IMD318 group assignment. It is not officially affiliated with or endorsed by the Malaysian Nature Society (MNS).
+
+
+## 1. Project Purpose
+
+This project focuses on redesigning the website of the Malaysian Nature Society (MNS). The website provides information about the organisation, its programmes, activities and ways for the public to get involved.
+
+The redesign aims to make the website easier to navigate, improve the presentation of information and provide a better experience for visitors on desktop and mobile devices.
+
+## 2. Target Users
+
+The website is designed for:
+
+- People interested in nature and conservation.
+- Students, teachers and educational institutions.
+- Individuals interested in volunteering.
+- Potential members, donors and partners.
+- Visitors looking for information about MNS programmes and activities.
+
+## 3. Team Members and Contributions
+
+| 1 | [NUR AULIA ARISSYA BINTI MOHD ZAIDI] | [2024207524] |                    |
+| 2 | [NUR ALEEYA ADDINI BINTI ABDULLAH] | [2024296402] | [Responsibilities] |
+| 3 | [NORHARIESYA AMANI BINTI CHE DAN] | [2024445772] | [Responsibilities] |
+| 4 | [NUR IZZATI BINTI ROSENAN] | [2024248498] | [Responsibilities] |
+| 5 | [NURUL AMIRAH BINTI YAHAYA] | [2024830014] | [Responsibilities] |
+
+### Individual Contribution Evidence
+
+GitHub contributions are recorded through commits and other repository activities.
+
+| Member | GitHub Username | Commit / Contribution Link |
+
+| [NUR AULIA ARISSYA BINTI MOHD ZAIDI] | [Username] | [Insert link] |
+| [NUR ALEEYA ADDINI BINTI ABDULLAH]   | [ardeene]  | [Insert link] |
+| [NORHARIESYA AMANI BINTI CHE DAN]    | [hrsyaaa]  | [Insert link] |
+| [NUR IZZATI BINTI ROSENAN]           | [zatirsn]  | [Insert link] |
+| [NURUL AMIRAH BINTI YAHAYA]          | [luvyraa]  | [Insert link] |
+
+## 4. Website Pages and Features
+
+| Home | `index.html` | Introduction and website highlights |
+| About | `about.html` | Organisation background, mission and history |
+| Programmes | `programmes.html` | Nature education, programmes, parks and centres |
+| News | `news.html` | Latest news and updates |
+| Get Involved | `get-involved.html` | Membership, volunteering, donations and partnerships |
+| Contact | `contact.html` | Contact information and enquiry form |
+
+### Main Website Features
+
+- Navigation menu linking all website pages.
+- Responsive layout for different screen sizes.
+- Tables to organise information.
+- FAQ section using HTML details and summary elements.
+- Images to support website content.
+- Contact form interface.
+- JavaScript enhancements where applicable.
+
+## 5. Project Structure
+
+```text
+mns-website/
+│
+├── index.html
+├── about.html
+├── programmes.html
+├── news.html
+├── get-involved.html
+├── contact.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── main.js
+│
+├── images/
+│   ├── logo.svg
+│   ├── [image-file-1]
+│   ├── [image-file-2]
+│   └── [other-images]
+│
+└── README.md
+```
+
+## 6. Design and Technologies
+
+### Design Approach
+
+The website uses a nature-inspired design with forest green and cream as its main colours. The layout is kept simple to make the content easy to read and navigate.
+
+### Technologies Used
+
+- **HTML5** – Website structure and content.
+- **CSS3** – Layout, styling and responsive design.
+- **JavaScript** – Interactive website features.
+- **GitHub** – Version control and collaboration.
+- **GitHub Pages** – Website hosting.
+- **EmEditor / Visual Studio Code** – Code editing.
+
+## 7. Testing Summary
+
+The website is tested to check its functionality and appearance.
+
+| Testing Area | Result / Remarks |
+|---|---|
+| Navigation links | [To be tested] |
+| Internal page links | [To be tested] |
+| Images and file paths | [To be tested] |
+| Desktop layout | [To be tested] |
+| Mobile layout | [To be tested] |
+| Contact form | [To be tested] |
+| JavaScript features | [To be tested] |
+| Browser compatibility | [To be tested] |
+
+## 8. Known Limitations
+
+- The contact form is a demonstration interface and does not send actual messages without a backend or form service.
+- Some website information may need to be updated based on the latest information from MNS.
+- The website is developed as an academic project and is not an official MNS website.
+
+## 9. Sources and Acknowledgements
+
+### Organisation Information
+
+- Malaysian Nature Society (MNS): https://www.mns.my
+
+### Images and Visual Materials
+
+| No. | Image / Description | Original Source Link | Photographer / Credit |
+
+| 1 | [Image description] | [Paste image source link] | [Photographer name] |
+| 2 | [Image description] | [Paste image source link] | [Photographer name] |
+| 3 | [Image description] | [Paste image source link] | [Photographer name] |
+| 4 | [Image description] | [Paste image source link] | [Photographer name] |
+| 5 | [Image description] | [Paste image source link] | [Photographer name] |
+
+### Other Resources
+
+- Google Fonts: https://fonts.google.com
+- [Insert other references or resources used]
+
+### AI Assistance
+
+AI tools were used to support brainstorming, review website content and provide coding suggestions during development. The group reviewed and modified the suggested content and code before using them in the project.
+
+## 10. Project Notes
+
+This project was developed collaboratively through a shared GitHub repository. Each member was assigned responsibilities and contributed to the website development.
+
+The group used GitHub commits to record changes and track individual contributions.
+
+---
+
+**IMD318 Group Assignment**  
+**Malaysian Nature Society Website Redesign**
