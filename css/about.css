@@ -1,238 +1,258 @@
-/* =================================
-   ABOUT PAGE - MALAYSIAN NATURE SOCIETY
-   ================================= */
+/* ==========================================================
+   ABOUT PAGE ONLY
+   Uses the shared design tokens and base styles from style.css.
+   Load this file AFTER style.css.
+   ========================================================== */
 
-/* HERO SECTION */
-
-.about-page .hero {
-    padding: 90px 0;
-    color: #ffffff;
-    background: linear-gradient(120deg, #1f4229, #2e5e3e);
+.about-page {
+    overflow-x: hidden;
 }
 
-.about-page .hero small {
-    color: #c5dfbd;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 3px;
+/* About hero - separate class so it will not affect other pages */
+.about-page .about-hero {
+    background: var(--forest-dark);
+    color: var(--white);
+    padding-block: clamp(3.5rem, 8vw, 6rem);
+    border-bottom: 6px solid var(--leaf);
+}
+
+.about-page .about-hero h1 {
+    color: var(--white);
+    max-width: 18ch;
+    margin-bottom: var(--space-2);
+}
+
+.about-page .about-eyebrow {
+    color: var(--earth);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
+    margin-bottom: 0.65rem;
 }
 
-.about-page .hero h1 {
-    max-width: 700px;
-    margin: 15px 0;
-    font-size: 52px;
-    line-height: 1.2;
+.about-page .about-hero .about-eyebrow {
+    color: #d8e8d3;
 }
 
-.about-page .hero p {
-    max-width: 680px;
-    margin: 0;
-    color: #edf2e9;
-    font-size: 17px;
-    line-height: 1.8;
+.about-page .about-intro {
+    max-width: 650px;
+    font-size: clamp(1.05rem, 2vw, 1.2rem);
+    margin-bottom: 0;
+    color: var(--white);
 }
 
-/* CONTENT SECTIONS */
-
-.about-page .section {
-    padding: 75px 0;
-}
-
-.about-page .section h2 {
-    margin: 0 0 20px;
-    color: #1f4229;
-    font-size: 30px;
-}
-
-.about-page .section p {
-    color: #55584f;
-    line-height: 1.8;
-}
-
-/* OUR STORY */
-
-.about-page .story {
+/* Our story */
+.about-page .about-story-grid {
     display: grid;
-    grid-template-columns: 0.7fr 1.8fr;
-    gap: 60px;
-    align-items: start;
+    grid-template-columns: minmax(0, 1.7fr) minmax(220px, 0.8fr);
+    align-items: center;
+    gap: var(--space-4);
 }
 
-.about-page .story-year {
-    color: #6ba368;
-    font-size: 68px;
-    font-weight: bold;
-    line-height: 1;
+.about-page .about-story p {
+    max-width: 72ch;
 }
 
-.about-page .story-label {
+.about-page .about-year-card {
+    min-height: 210px;
+    padding: var(--space-3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: var(--forest);
+    border-radius: var(--radius);
+    border-bottom: 6px solid var(--leaf);
+}
+
+.about-page .about-year {
     display: block;
-    margin-top: 12px;
-    color: #8a4a15;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    text-transform: uppercase;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 7vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.1;
 }
 
-/* MISSION SECTION */
-
-.about-page .mission-section {
-    background-color: #eeebdf;
+.about-page .about-year-label {
+    color: var(--white);
+    margin-top: 0.75rem;
 }
 
-.about-page .mission-intro {
+/* Mission */
+.about-page .about-mission-heading {
     max-width: 760px;
-    margin-bottom: 35px;
+    margin-bottom: var(--space-4);
 }
 
-.about-page .cards {
+.about-page .about-mission-heading > p:last-child {
+    margin-bottom: 0;
+}
+
+/* Three equal-width cards.
+   The grid stretches cards to equal height in each row. */
+.about-page .about-cards {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
+    gap: var(--space-3);
     align-items: stretch;
 }
 
-.about-page .card {
-    padding: 28px;
-    background-color: #ffffff;
-    border-top: 4px solid #6ba368;
-    border-radius: 4px;
-    box-shadow: 0 3px 12px rgba(31, 66, 41, 0.05);
-    transition: transform 0.25s ease,
-                box-shadow 0.25s ease;
+.about-page .about-cards .about-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 230px;
+    height: auto;
+    margin: 0;
+    padding: var(--space-3);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--leaf);
+    border-radius: var(--radius);
+    box-sizing: border-box;
 }
 
-.about-page .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 22px rgba(31, 66, 41, 0.10);
+.about-page .about-card-number {
+    display: inline-block;
+    color: var(--earth);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: var(--space-2);
 }
 
-.about-page .card h3 {
-    margin: 12px 0 8px;
-    color: #2e5e3e;
-    font-size: 20px;
+.about-page .about-cards .about-card h3 {
+    margin: 0 0 var(--space-1);
 }
 
-.about-page .card p {
-    margin-bottom: 0;
-    font-size: 14px;
+.about-page .about-cards .about-card p {
+    margin: 0;
+    max-width: none;
 }
 
-.about-page .card-number {
-    color: #a85a1c;
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 2px;
+/* Milestones table */
+.about-page .about-section-intro {
+    margin-bottom: var(--space-3);
 }
 
-/* MILESTONES */
-
-.about-page .timeline {
-    max-width: 850px;
-    margin: 35px 0 20px 8px;
-    padding-left: 28px;
-    border-left: 2px solid #b7c8ad;
+.about-page .about-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: var(--radius);
 }
 
-.about-page .timeline-item {
-    position: relative;
-    margin-bottom: 35px;
-    padding-left: 18px;
+.about-page .about-table {
+    width: 100%;
+    min-width: 420px;
+    border-collapse: collapse;
+    background: var(--white);
 }
 
-.about-page .timeline-item::before {
-    content: "";
-    position: absolute;
-    top: 7px;
-    left: -36px;
-    width: 12px;
-    height: 12px;
-    background-color: #6ba368;
-    border: 3px solid #f7f4ec;
-    border-radius: 50%;
-    box-shadow: 0 0 0 1px #6ba368;
+.about-page .about-table th,
+.about-page .about-table td {
+    padding: 1rem 1.2rem;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
 }
 
-.about-page .timeline-year {
-    color: #a85a1c;
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 2px;
+.about-page .about-table th {
+    background: var(--forest);
+    color: var(--white);
+    font-weight: 600;
 }
 
-.about-page .timeline-item h3 {
-    margin: 7px 0;
-    color: #1f4229;
-    font-size: 19px;
+.about-page .about-table td:first-child {
+    width: 110px;
+    color: var(--forest-dark);
+    font-weight: 700;
+    white-space: nowrap;
 }
 
-.about-page .timeline-item p {
+.about-page .about-note {
+    margin-top: var(--space-2);
+    margin-bottom: 0.4rem;
+    font-size: 0.92rem;
+}
+
+.about-page .about-source {
+    color: #555;
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+/* Footer layout */
+.about-page .about-footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: var(--space-4);
+}
+
+.about-page .about-footer-grid h2,
+.about-page .about-footer-grid h3 {
+    color: var(--white);
+}
+
+.about-page .about-footer-grid ul {
+    list-style: none;
+    padding: 0;
     margin: 0;
 }
 
-.about-page .source {
-    margin-top: 25px;
-    font-size: 13px;
+.about-page .about-footer-grid li {
+    margin-bottom: 0.3rem;
 }
 
-.about-page .source a {
-    color: #2e5e3e;
-    font-weight: bold;
+.about-page .footer-bottom {
+    align-items: flex-start;
 }
 
+.about-page .footer-bottom p {
+    max-width: 75ch;
+}
 
-/* RESPONSIVE DESIGN */
-
-@media (max-width: 768px) {
-
-    .about-page .hero {
-        padding: 65px 0;
-    }
-
-    .about-page .hero h1 {
-        font-size: 40px;
-    }
-
-    .about-page .section {
-        padding: 55px 0;
-    }
-
-    .about-page .section h2 {
-        font-size: 26px;
-    }
-
-    .about-page .story {
+/* Tablet */
+@media (max-width: 48em) {
+    .about-page .about-story-grid {
         grid-template-columns: 1fr;
-        gap: 25px;
     }
 
-    .about-page .story-year {
-        font-size: 52px;
+    .about-page .about-year-card {
+        min-height: 160px;
     }
 
-    .about-page .cards {
-        grid-template-columns: 1fr;
-        gap: 20px;
+    .about-page .about-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .about-page .card {
-        padding: 25px;
+    .about-page .about-footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
 }
 
-/* REDUCE ANIMATION WHEN REQUESTED */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .about-page .card {
-        transition: none;
+/* Mobile */
+@media (max-width: 36em) {
+    .about-page .about-cards {
+        grid-template-columns: 1fr;
     }
 
-    .about-page .card:hover {
-        transform: none;
+    .about-page .about-cards .about-card {
+        min-height: 0;
     }
 
+    .about-page .about-footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-3);
+    }
+
+    .about-page .about-table th,
+    .about-page .about-table td {
+        padding: 0.8rem;
+    }
 }
