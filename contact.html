@@ -34,14 +34,18 @@
   </header>
 
   <main id="main">
-    <section class="section">
+    <section class="page-header">
       <div class="container">
         <h1>Contact us</h1>
         <p>Questions about membership, volunteering or school visits? Use the details below or the enquiry form.</p>
+      </div>
+    </section>
 
+    <section class="section">
+      <div class="container">
         <div class="grid grid--2">
 
-          <div>
+          <div class="card">
             <h2>MNS headquarters</h2>
             <address>
               Malaysian Nature Society<br>
@@ -51,10 +55,10 @@
             </address>
             <p>Phone: <a href="tel:+60322879422">03-2287 9422</a><br>
                Email: <a href="mailto:mns@mns.org.my">mns@mns.org.my</a></p>
-            <p>Please check these details on the <a href="https://mns.my" target="_blank" rel="noopener">official MNS website (opens in a new tab)</a> before relying on them.</p>
+            <p class="meta">Please check these details on the <a href="https://mns.my" target="_blank" rel="noopener">official MNS website (opens in a new tab)</a> before relying on them.</p>
           </div>
 
-          <div>
+          <div class="card">
             <h2>Enquiry form</h2>
             <p class="form-note">Demo form for a student project. Your message is not sent anywhere. To contact MNS, use the details on this page.</p>
 
@@ -102,51 +106,26 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container grid grid--3">
+    <div class="container grid grid--3 footer-grid">
       <div>
         <h2>Malaysian Nature Society</h2>
         <address>
           JKR 641, Jalan Kelantan,<br>
           Bukit Persekutuan,<br>
-          50480 Kuala Lumpur
+          50480 Kuala Lumpur, Malaysia
         </address>
       </div>
       <div>
         <h2>Quick links</h2>
         <ul>
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="programmes.html">Programmes</a></li>
           <li><a href="news.html">News</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="get-involved.html">Get involved</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
         </ul>
       </div>
       <div>
         <h2>Official site</h2>
-        <p><a href="https://mns.my" target="_blank" rel="noopener">Visit mns.my (opens in a new tab)</a></p>
-      </div>
-    </div>
-    <div class="container">
-      <p class="footer-note">This is a student project for IMD318 and is not officially affiliated with the Malaysian Nature Society. Images and content sources are credited in the README.</p>
-    </div>
-  </footer>
-
-  <script src="js/main.js"></script>
-  <script>
-    // Demo behaviour: show a clear message instead of pretending to send data.
-    // Browser validation (required, type=email, pattern, minlength) runs first.
-    (function () {
-      var form = document.getElementById("enquiry-form");
-      var status = document.getElementById("form-status");
-      if (!form || !status) return;
-
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        status.textContent = "Thank you. This is a demo form, so your message was not sent. Please use the contact details on this page.";
-        form.reset();
-      });
-    })();
-  </script>
-</body>
-</html>
-
-cuba check this design
+        <p><a href="
