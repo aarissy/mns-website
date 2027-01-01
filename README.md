@@ -57,20 +57,31 @@ GitHub contributions are recorded through commits and other repository activitie
 ## 4. Website Pages and Features
 
 | Home | `index.html` | Introduction and website highlights |
+
 | About | `about.html` | Organisation background, mission and history |
+
 | Programmes | `programmes.html` | Nature education, programmes, parks and centres |
+
 | News | `news.html` | Latest news and updates |
+
 | Get Involved | `get-involved.html` | Membership, volunteering, donations and partnerships |
+
 | Contact | `contact.html` | Contact information and enquiry form |
 
 ### Main Website Features
 
 - Navigation menu linking all website pages.
+
 - Responsive layout for different screen sizes.
+
 - Tables to organise information.
+
 - FAQ section using HTML details and summary elements.
+
 - Images to support website content.
+
 - Contact form interface.
+
 - JavaScript enhancements where applicable.
 
 ## 5. Project Structure
@@ -170,15 +181,15 @@ The website is tested to check its functionality and appearance.
 
 | 12 | [Wildlife Conservation] | [https://pin.it/18piA0r40] | from Pinterest
 
-| 13 | [Kuala Selangor Nature Park] | [] | 
+| 13 | [Kuala Selangor Nature Park] | [https://share.google/wczAmzytNdUaCd96N] | Trip.com Kuala Selangor travel guide
 
-| 14 | [Nature Education Centre] | [https://share.google/J5W5KAwsGtrSJJZI2] 
+| 14 | [Nature Education Centre] | [https://share.google/J5W5KAwsGtrSJJZI2] Nature Education Centre Facebook
 
-| 15 | [MNS-BOH Field Study Centre] | [https://share.google/MZTOSchACLvLtdurz] 
+| 15 | [MNS-BOH Field Study Centre] | [https://share.google/MZTOSchACLvLtdurz] TL Chua's Blog
 
-| 16 | [Rimba Ilmu (UM)] | [https://share.google/sufKq0TBnjfLW5I8t] 
+| 16 | [Universiti Malaya's Rimba Ilmu Botanic Garden] | [https://share.google/sufKq0TBnjfLW5I8t] NextGen Pulse
 
-| 17 | [Endau-Rompin National Park] | [https://share.google/vkGiIdiAXrkwvXLgi] 
+| 17 | [Endau-Rompin National Park] | [https://share.google/vkGiIdiAXrkwvXLgi] Wikipedia
 
 ### Other Resources
 
