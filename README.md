@@ -29,9 +29,13 @@ The website is designed for:
 ## 3. Team Members and Contributions
 
 | 1 | [NUR AULIA ARISSYA BINTI MOHD ZAIDI] | [2024207524] |                    |
+
 | 2 | [NUR ALEEYA ADDINI BINTI ABDULLAH] | [2024296402] | [Responsibilities] |
+
 | 3 | [NORHARIESYA AMANI BINTI CHE DAN] | [2024445772] | [Responsibilities] |
+
 | 4 | [NUR IZZATI BINTI ROSENAN] | [2024248498] | [Responsibilities] |
+
 | 5 | [NURUL AMIRAH BINTI YAHAYA] | [2024830014] | [Responsibilities] |
 
 ### Individual Contribution Evidence
