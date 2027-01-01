@@ -28,15 +28,15 @@ The website is designed for:
 
 ## 3. Team Members and Contributions
 
-| 1 | [NUR AULIA ARISSYA BINTI MOHD ZAIDI] | [2024207524] |                    |
+| 1 | [NUR AULIA ARISSYA BINTI MOHD ZAIDI] | [2024207524] | [Repository setup and management, editing and developing Prgrammes and Get Involved Pages, and main CSS styling]                
 
-| 2 | [NUR ALEEYA ADDINI BINTI ABDULLAH] | [2024296402] | [Responsibilities] |
+| 2 | [NUR ALEEYA ADDINI BINTI ABDULLAH] | [2024296402] | [Editing and developing the News page and News page styling (news.css)] 
 
-| 3 | [NORHARIESYA AMANI BINTI CHE DAN] | [2024445772] | [Responsibilities] |
+| 3 | [NORHARIESYA AMANI BINTI CHE DAN] | [2024445772] | [Editing and developing the About page and About page styling (news.css)] 
 
-| 4 | [NUR IZZATI BINTI ROSENAN] | [2024248498] | [Responsibilities] |
+| 4 | [NUR IZZATI BINTI ROSENAN] | [2024248498] | [Editing and developing Contact page] 
 
-| 5 | [NURUL AMIRAH BINTI YAHAYA] | [2024830014] | [Responsibilities] |
+| 5 | [NURUL AMIRAH BINTI YAHAYA] | [2024830014] | [Editing and developing Home page (index.html)] 
 
 ### Individual Contribution Evidence
 
