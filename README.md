@@ -7,7 +7,7 @@
 **Live Website:** [NANTI MASUKKAN AFTER DAN DEPLOY]  
 **GitHub Repository:** [THIS ONE OSO]
 
-> This website is a student project developed for the IMD318 group assignment. It is not officially affiliated with or endorsed by the Malaysian Nature Society (MNS).
+This website is a student project developed for the IMD318 group assignment. It is not officially affiliated with or endorsed by the Malaysian Nature Society (MNS).
 
 
 ## 1. Project Purpose
@@ -44,10 +44,14 @@ GitHub contributions are recorded through commits and other repository activitie
 
 | Member | GitHub Username | Commit / Contribution Link |
 
-| [NUR AULIA ARISSYA BINTI MOHD ZAIDI] | [Username] | [Insert link] |
+| [NUR AULIA ARISSYA BINTI MOHD ZAIDI] | [aarissy] | [Insert link] |
+
 | [NUR ALEEYA ADDINI BINTI ABDULLAH]   | [ardeene]  | [Insert link] |
+
 | [NORHARIESYA AMANI BINTI CHE DAN]    | [hrsyaaa]  | [Insert link] |
+
 | [NUR IZZATI BINTI ROSENAN]           | [zatirsn]  | [Insert link] |
+
 | [NURUL AMIRAH BINTI YAHAYA]          | [luvyraa]  | [Insert link] |
 
 ## 4. Website Pages and Features
@@ -163,7 +167,6 @@ This project was developed collaboratively through a shared GitHub repository. E
 
 The group used GitHub commits to record changes and track individual contributions.
 
----
 
 **IMD318 Group Assignment**  
 **Malaysian Nature Society Website Redesign**
