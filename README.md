@@ -28,15 +28,15 @@ The website is designed for:
 
 ## 3. Team Members and Contributions
 
-| 1 | [NUR AULIA ARISSYA BINTI MOHD ZAIDI] | [2024207524] | [Repository setup and management, editing and developing Prgrammes and Get Involved Pages, and main CSS styling]                
+1. NUR AULIA ARISSYA BINTI MOHD ZAIDI [2024207524] | [Repository setup and management, editing and developing Prgrammes and Get Involved Pages, and main CSS styling]                
 
-| 2 | [NUR ALEEYA ADDINI BINTI ABDULLAH] | [2024296402] | [Editing and developing the News page and News page styling (news.css)] 
+2. NUR ALEEYA ADDINI BINTI ABDULLAH  [2024296402] | [Editing and developing the News page and News page styling (news.css)] 
 
-| 3 | [NORHARIESYA AMANI BINTI CHE DAN] | [2024445772] | [Editing and developing the About page and About page styling (news.css)] 
+3. NORHARIESYA AMANI BINTI CHE DAN  [2024445772] | [Editing and developing the About page and About page styling (news.css)] 
 
-| 4 | [NUR IZZATI BINTI ROSENAN] | [2024248498] | [Editing and developing Contact page] 
+4. NUR IZZATI BINTI ROSENAN  [2024248498] | [Editing and developing Contact page] 
 
-| 5 | [NURUL AMIRAH BINTI YAHAYA] | [2024830014] | [Editing and developing Home page (index.html)] 
+5. NURUL AMIRAH BINTI YAHAYA  [2024830014] | [Editing and developing Home page (index.html)] 
 
 ### Individual Contribution Evidence
 
@@ -44,29 +44,29 @@ GitHub contributions are recorded through commits and other repository activitie
 
 | Member | GitHub Username | Commit / Contribution Link |
 
-| [NUR AULIA ARISSYA BINTI MOHD ZAIDI] | [aarissy] | [Insert link] |
+NUR AULIA ARISSYA BINTI MOHD ZAIDI | [aarissy] | [Insert link] |
 
-| [NUR ALEEYA ADDINI BINTI ABDULLAH]   | [ardeene]  | [Insert link] |
+NUR ALEEYA ADDINI BINTI ABDULLAH   | [ardeene]  | [Insert link] |
 
-| [NORHARIESYA AMANI BINTI CHE DAN]    | [hrsyaaa]  | [Insert link] |
+NORHARIESYA AMANI BINTI CHE DAN    | [hrsyaaa]  | [Insert link] |
 
-| [NUR IZZATI BINTI ROSENAN]           | [zatirsn]  | [Insert link] |
+NUR IZZATI BINTI ROSENAN           | [zatirsn]  | [Insert link] |
 
-| [NURUL AMIRAH BINTI YAHAYA]          | [luvyraa]  | [Insert link] |
+NURUL AMIRAH BINTI YAHAYA          | [luvyraa]  | [Insert link] |
 
 ## 4. Website Pages and Features
 
-| Home | `index.html` | Introduction and website highlights |
+Home  (`index.html`) | Introduction and website highlights 
 
-| About | `about.html` | Organisation background, mission and history |
+About (`about.html`) | Organisation background, mission and history 
 
-| Programmes | `programmes.html` | Nature education, programmes, parks and centres |
+Programmes (`programmes.html`) | Nature education, programmes, parks and centres 
 
-| News | `news.html` | Latest news and updates |
+News (`news.html`) | Latest news and updates 
 
-| Get Involved | `get-involved.html` | Membership, volunteering, donations and partnerships |
+Get Involved (`get-involved.html`) | Membership, volunteering, donations and partnerships 
 
-| Contact | `contact.html` | Contact information and enquiry form |
+Contact (`contact.html`) | Contact information and enquiry form 
 
 ### Main Website Features
 
@@ -157,39 +157,39 @@ The website is tested to check its functionality and appearance.
 
 | No. | Image / Description | Original Source Link | Photographer / Credit |
 
-| 1 | [Official Statement from the Malaysian Nature Society (news)] | [https://mns.my/wp-content/uploads/2025/11/Asset-76.png]
+1. Official Statement from the Malaysian Nature Society (news) | [https://mns.my/wp-content/uploads/2025/11/Asset-76.png]
 
-| 2 | [Annual General Meeting (news)] | [https://mns.my/wp-content/uploads/2026/07/unnamed-2.jpg] 
+2. Annual General Meeting (news) | [https://mns.my/wp-content/uploads/2026/07/unnamed-2.jpg] 
 
-| 3 | [Pesta Sayap (news)] | [https://mns.my/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-20-at-14.34.34-1.jpeg] 
+3. Pesta Sayap (news) | [https://mns.my/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-20-at-14.34.34-1.jpeg] 
 
-| 4 | [Branch AGMs (news)] | [https://mns.my/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-10-at-08.12.51.jpeg] 
+4. Branch AGMs (news) | [https://mns.my/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-10-at-08.12.51.jpeg] 
 
-| 5 | [Forest-hero from] | [https://www.pinterest.com/pin/72620612719680350/] | from Pinterest
+5. Forest-hero from | [https://www.pinterest.com/pin/72620612719680350/] | from Pinterest
 
-| 6 | [Conservation] | [https://www.pinterest.com/pin/962855595325940082/] | from Pinterest
+6. Conservation | [https://www.pinterest.com/pin/962855595325940082/] | from Pinterest
 
-| 7 | [Environmental Education ] | [https://www.pinterest.com/pin/666040232440102657/] | from Pinterest
+7. Environmental Education  | [https://www.pinterest.com/pin/666040232440102657/] | from Pinterest
 
-| 8 | [Nature Park and Centres] | [https://www.pinterest.com/pin/154177987223005485/] | from Pinterest
+8. Nature Park and Centres | [https://www.pinterest.com/pin/154177987223005485/] | from Pinterest
 
-| 9 | [Take the Lesson Outside] | [https://pin.it/4RS4xH0LV] | from Pinterest
+9. Take the Lesson Outside | [https://pin.it/4RS4xH0LV] | from Pinterest
 
-| 10 | [Classes] | [https://pin.it/4LriGU1Uk] | from Pinterest
+10. Classes | [https://pin.it/4LriGU1Uk] | from Pinterest
 
-| 11 | [Forest Vegetation (U.S. National Park Service] | [https://www.pinterest.com/pin/4594445789565124992/] | from Pinterest
+11. Forest Vegetation (U.S. National Park Service | [https://www.pinterest.com/pin/4594445789565124992/] | from Pinterest
 
-| 12 | [Wildlife Conservation] | [https://pin.it/18piA0r40] | from Pinterest
+12. Wildlife Conservation | [https://pin.it/18piA0r40] | from Pinterest
 
-| 13 | [Kuala Selangor Nature Park] | [https://share.google/wczAmzytNdUaCd96N] | Trip.com Kuala Selangor travel guide
+13. Kuala Selangor Nature Park | [https://share.google/wczAmzytNdUaCd96N] | Trip.com Kuala Selangor travel guide
 
-| 14 | [Nature Education Centre] | [https://share.google/J5W5KAwsGtrSJJZI2] Nature Education Centre Facebook
+14. Nature Education Centre | [https://share.google/J5W5KAwsGtrSJJZI2] Nature Education Centre Facebook
 
-| 15 | [MNS-BOH Field Study Centre] | [https://share.google/MZTOSchACLvLtdurz] TL Chua's Blog
+15. MNS-BOH Field Study Centre | [https://share.google/MZTOSchACLvLtdurz] TL Chua's Blog
 
-| 16 | [Universiti Malaya's Rimba Ilmu Botanic Garden] | [https://share.google/sufKq0TBnjfLW5I8t] NextGen Pulse
+16. Universiti Malaya's Rimba Ilmu Botanic Garden | [https://share.google/sufKq0TBnjfLW5I8t] NextGen Pulse
 
-| 17 | [Endau-Rompin National Park] | [https://share.google/vkGiIdiAXrkwvXLgi] Wikipedia
+17. Endau-Rompin National Park | [https://share.google/vkGiIdiAXrkwvXLgi] Wikipedia
 
 ### Other Resources
 
