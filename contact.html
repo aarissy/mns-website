@@ -3,14 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact | Malaysian Nature Society </title>
-  <meta name="description" content="Contact details and enquiry form for the Malaysian Nature Society">
+  <title>Contact | Malaysian Nature Society</title>
+  <meta name="description" content="Contact details and enquiry form for the Malaysian Nature Society.">
   <script>document.documentElement.classList.add("js");</script>
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* ---------- 7. Cards ---------- */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-left: 5px solid var(--leaf);
+      border-radius: var(--radius);
+      padding: var(--space-3);
+      text-align: justify;
+
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      height: 100%;
+    }
+
+    .card > :last-child {
+      margin-top: auto;
+    }
+
+    .card form {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .grid {
+      gap: var(--space-3);
+    }
+  </style>
 </head>
 <body>
 
@@ -18,7 +48,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">MNS <span class="visually-hidden">Malaysian Nature Society, </span>Student Project</a>
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">MNS <span class="visually-hidden">Malaysian Nature Society</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <ul>
@@ -59,7 +89,7 @@
 
           <div class="card">
             <h2>Enquiry form</h2>
-            <p class="form-note">Demo form for a student project. Your message is not sent anywhere. To contact MNS, use the details on this page.</p>
+            <p class="form-note">Demo form. Your message is not sent anywhere. To contact MNS, use the details on this page.</p>
 
             <form id="enquiry-form" action="#" method="post">
               <div class="form-group">
@@ -96,47 +126,4 @@
 
               <button class="btn" type="submit">Send enquiry</button>
               <p id="form-status" role="status" class="form-note"></p>
-            </form>
-          </div>
-
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container grid grid--3 footer-grid">
-      <div>
-        <h2>Malaysian Nature Society</h2>
-        <address>
-          JKR 641, Jalan Kelantan,<br>
-          Bukit Persekutuan,<br>
-          50480 Kuala Lumpur, Malaysia
-        </address>
-      </div>
-      <div>
-        <h2>Quick links</h2>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="programmes.html">Programmes</a></li>
-          <li><a href="news.html">News</a></li>
-          <li><a href="get-involved.html">Get involved</a></li>
-          <li><a href="contact.html" aria-current="page">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Official site</h2>
-        <p><a href="https://www.mns.my/" target="_blank" rel="noopener noreferrer">mns.my</a></p>
-        <p>Phone: <a href="tel:+60322879422">03-2287 9422</a><br>
-           Email: <a href="mailto:mns@mns.org.my">mns@mns.org.my</a></p>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <p>&copy; 2027 Malaysian Nature Society. For educational purposes only.</p>
-    </div>
-  </footer>
-
-  <script src="js/main.js"></script>
-</body>
-</html>
+            </
