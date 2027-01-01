@@ -1,54 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>Contact | Malaysian Nature Society</title>
   <meta name="description" content="Contact details and enquiry form for the Malaysian Nature Society.">
-  <script>document.documentElement.classList.add("js");</script>
+
+  <script>
+    document.documentElement.classList.add("js");
+  </script>
+
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
+
   <style>
-    .card {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-left: 5px solid var(--leaf);
-      border-radius: var(--radius);
-      padding: var(--space-3);
-      text-align: justify;
+    .contact-card form {
       display: flex;
       flex-direction: column;
       gap: var(--space-2, 1rem);
-      height: 100%;
     }
 
-    .card > form {
+    .contact-card .form-group {
       display: flex;
       flex-direction: column;
-      gap: var(--space-2, 1rem);
-      flex: 1 1 auto;
+      gap: 0.4rem;
     }
 
-    .card > form > :last-child {
-      margin-top: auto;
+    .contact-card textarea {
+      min-height: 140px;
+      resize: vertical;
     }
 
-    .grid {
-      gap: var(--space-3, 1.5rem);
+    .contact-card .form-note {
+      font-size: 0.9rem;
     }
   </style>
 </head>
-<body>
+
+<body class="contact-page" id="page-top">
 
   <a class="skip-link" href="#main">Skip to main content</a>
 
+  <!-- HEADER -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">MNS <span class="visually-hidden">Malaysian Nature Society</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="32" height="32">
+        Malaysian Nature Society
+        <span class="visually-hidden">Malaysian Nature Society, </span>
+      </a>
+
+      <button class="nav-toggle" type="button"
+        aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -59,36 +71,52 @@
           <li><a href="contact.html" aria-current="page">Contact</a></li>
         </ul>
       </nav>
+
     </div>
   </header>
 
+  <!-- MAIN CONTENT -->
   <main id="main">
-    <section class="page-header">
+
+    <div class="page-header">
       <div class="container">
         <h1>Contact us</h1>
-        <p>Questions about membership, volunteering or school visits? Use the details below or the enquiry form.</p>
+        <p>Questions about membership, volunteering or school visits? Get in touch with the Malaysian Nature Society.</p>
       </div>
-    </section>
+    </div>
 
+    <!-- CONTACT DETAILS AND ENQUIRY FORM -->
     <section class="section">
       <div class="container">
+
         <div class="grid grid--2">
 
-          <div class="card">
+          <article class="card contact-card">
             <h2>MNS headquarters</h2>
+            <p>
+              For general enquiries, you can contact or visit the Malaysian Nature Society headquarters.
+            </p>
+
             <address>
               Malaysian Nature Society<br>
               JKR 641, Jalan Kelantan,<br>
               Bukit Persekutuan,<br>
               50480 Kuala Lumpur, Malaysia
             </address>
-            <p>Phone: <a href="tel:+60322879422">03-2287 9422</a><br>
-               Email: <a href="mailto:mns@mns.org.my">mns@mns.org.my</a></p>
-          </div>
 
-          <div class="card">
+            <p>
+              <strong>Phone:</strong> <a href="tel:+60322879422">03-2287 9422</a><br>
+              <strong>Email:</strong> <a href="mailto:mns@mns.org.my">mns@mns.org.my</a>
+            </p>
+
+            <a class="btn btn--outline" href="https://www.mns.my/" target="_blank" rel="noopener noreferrer">
+              Visit official website
+            </a>
+          </article>
+
+          <article class="card contact-card">
             <h2>Enquiry form</h2>
-            <p class="form-note">Demo form. Your message is not sent anywhere. To contact MNS, use the details on this page.</p>
+            <p class="form-note">Demo form only. Your message is not sent anywhere. To contact MNS, please use the phone number or email address provided.</p>
 
             <form id="enquiry-form" action="#" method="post">
               <div class="form-group">
@@ -103,7 +131,9 @@
 
               <div class="form-group">
                 <label for="phone">Phone number (optional)</label>
-                <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9+\-\s]{9,15}" title="Use 9 to 15 digits, spaces, + or -">
+                <input type="tel" id="phone" name="phone" autocomplete="tel"
+                  pattern="[0-9+\-\s]{9,15}"
+                  title="Use 9 to 15 digits, spaces, + or -">
               </div>
 
               <div class="form-group">
@@ -126,46 +156,65 @@
               <button class="btn" type="submit">Send enquiry</button>
               <p id="form-status" role="status" class="form-note"></p>
             </form>
-          </div>
+          </article>
 
         </div>
       </div>
     </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer class="site-footer">
-    <div class="container grid grid--3 footer-grid">
+
+    <div class="container grid grid--3">
+
       <div>
         <h2>Malaysian Nature Society</h2>
+        <p>
+          Protecting Malaysia’s natural heritage through conservation,
+          education and community engagement.
+        </p>
+        <a class="btn btn--outline" href="contact.html">
+          Contact us <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <div>
+        <h2>Explore MNS</h2>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="get-involved.html">Get involved</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Headquarters</h2>
         <address>
           JKR 641, Jalan Kelantan,<br>
           Bukit Persekutuan,<br>
-          50480 Kuala Lumpur, Malaysia
+          50480 Kuala Lumpur, Malaysia.
         </address>
       </div>
-      <div>
-        <h2>Quick links</h2>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="programmes.html">Programmes</a></li>
-          <li><a href="news.html">News</a></li>
-          <li><a href="get-involved.html">Get involved</a></li>
-          <li><a href="contact.html" aria-current="page">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Official site</h2>
-        <p><a href="https://www.mns.my/" target="_blank" rel="noopener noreferrer">mns.my</a></p>
-        <p>Phone: <a href="tel:+60322879422">03-2287 9422</a><br>
-           Email: <a href="mailto:mns@mns.org.my">mns@mns.org.my</a></p>
-      </div>
+
     </div>
-    <div class="container footer-bottom">
-      <p>&copy; 2027 Malaysian Nature Society. All rights reserved.</p>
+
+    <div class="container footer-note footer-bottom">
+      <p>
+        IMD318 student project. Not officially affiliated with the
+        Malaysian Nature Society.
+      </p>
+
+      <a href="#page-top">
+        Back to top <span aria-hidden="true">↑</span>
+      </a>
     </div>
+
   </footer>
 
   <script src="js/main.js"></script>
+
 </body>
 </html>
