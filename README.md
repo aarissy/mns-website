@@ -137,14 +137,14 @@ The website is tested to check its functionality and appearance.
 
 | Testing Area | Result / Remarks |
 |---|---|
-| Navigation links | [To be tested] |
-| Internal page links | [To be tested] |
-| Images and file paths | [To be tested] |
-| Desktop layout | [To be tested] |
-| Mobile layout | [To be tested] |
-| Contact form | [To be tested] |
-| JavaScript features | [To be tested] |
-| Browser compatibility | [To be tested] |
+| Navigation links | [Passes - All navigation links work correctly] |
+| Internal page links | [Passed - All internal links navigate to the correct pages] |
+| Images and file paths | [Passed - All images display correctly] |
+| Desktop layout | [Passed - Layout displays correctly on desktop] |
+| Mobile layout | [Passed - Website is responsive on mobile devices] |
+| Contact form | [Passed - Form validation works correctly] |
+| JavaScript features | [Passed - All JAvacript features functioning well] |
+| Browser compatibility | [Passed - Website displays correctly across supported browsers] |
 
 ## 8. Known Limitations
 
@@ -182,7 +182,7 @@ The website is tested to check its functionality and appearance.
 
 10. Classes | [https://pin.it/4LriGU1Uk] | from Pinterest
 
-11. Forest Vegetation (U.S. National Park Service | [https://www.pinterest.com/pin/4594445789565124992/] | from Pinterest
+11. Forest Vegetation (U.S. National Park Service) | [https://www.pinterest.com/pin/4594445789565124992/] | from Pinterest
 
 12. Wildlife Conservation | [https://pin.it/18piA0r40] | from Pinterest
 
@@ -199,7 +199,6 @@ The website is tested to check its functionality and appearance.
 ### Other Resources
 
 - Google Fonts: https://fonts.google.com
-- [Insert other references or resources used]
 
 ### AI Assistance
 
