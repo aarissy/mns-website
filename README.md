@@ -3,9 +3,9 @@
 
 **Course:** IMD318 – Introduction to Web Content Management and Design  
 **Assessment:** Group Assignment – Corporate Website Design, Development and Deployment  
-**Group Name:** [Malaysian Nature Society]  
-**Live Website:** [NANTI MASUKKAN AFTER DAN DEPLOY]  
-**GitHub Repository:** [THIS ONE OSO]
+**Group Name:** Malaysian Nature Society  
+**Live Website:** https://aarissy.github.io/mns-website/ 
+**GitHub Repository:** https://github.com/aarissy/mns-website
 
 This website is a student project developed for the IMD318 group assignment. It is not officially affiliated with or endorsed by the Malaysian Nature Society (MNS).
 
