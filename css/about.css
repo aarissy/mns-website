@@ -12,7 +12,7 @@
 .about-page .about-hero {
     background: var(--forest-dark);
     color: var(--white);
-    padding-block: clamp(3.5rem, 8vw, 6rem);
+    padding-block: clamp(2rem, 5vw, 3.5rem);
     border-bottom: 6px solid var(--leaf);
 }
 
