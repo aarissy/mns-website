@@ -99,10 +99,13 @@ mns-website/
 ├── contact.html
 │
 ├── css/
-│   └── style.css
-│
+│   └── style.css   
+│   └── about.css
+│   └── news.css
+│ 
 ├── js/
 │   └── main.js
+│   └── news.js
 │
 ├── images/
 │   ├── logo.svg
