@@ -52,6 +52,7 @@
 
 .about-page .about-story p {
     max-width: 72ch;
+    text-align: justify;
 }
 
 .about-page .about-year-card {
