@@ -501,3 +501,7 @@
     transform: none !important;
   }
 }
+
+.news-page .news-breadcrumb {
+   display: none !important;
+}
