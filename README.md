@@ -137,14 +137,14 @@ The website is tested to check its functionality and appearance.
 
 | Testing Area | Result / Remarks |
 |---|---|
-| Navigation links | [Passes - All navigation links work correctly] |
-| Internal page links | [Passed - All internal links navigate to the correct pages] |
-| Images and file paths | [Passed - All images display correctly] |
-| Desktop layout | [Passed - Layout displays correctly on desktop] |
-| Mobile layout | [Passed - Website is responsive on mobile devices] |
-| Contact form | [Passed - Form validation works correctly] |
-| JavaScript features | [Passed - All JAvacript features functioning well] |
-| Browser compatibility | [Passed - Website displays correctly across supported browsers] |
+| Navigation links | Passes - All navigation links work correctly |
+| Internal page links | Passed - All internal links navigate to the correct pages |
+| Images and file paths | Passed - All images display correctly |
+| Desktop layout | Passed - Layout displays correctly on desktop |
+| Mobile layout | Passed - Website is responsive on mobile devices |
+| Contact form | Passed - Form validation works correctly |
+| JavaScript features | Passed - All JAvacript features functioning well |
+| Browser compatibility | Passed - Website displays correctly across supported browsers |
 
 ## 8. Known Limitations
 
