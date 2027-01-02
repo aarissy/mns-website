@@ -4,7 +4,9 @@
 **Course:** IMD318 – Introduction to Web Content Management and Design  
 **Assessment:** Group Assignment – Corporate Website Design, Development and Deployment  
 **Group Name:** Malaysian Nature Society  
+
 **Live Website:** https://aarissy.github.io/mns-website/ 
+
 **GitHub Repository:** https://github.com/aarissy/mns-website
 
 This website is a student project developed for the IMD318 group assignment. It is not officially affiliated with or endorsed by the Malaysian Nature Society (MNS).
@@ -44,15 +46,15 @@ GitHub contributions are recorded through commits and other repository activitie
 
 | Member | GitHub Username | Commit / Contribution Link |
 
-NUR AULIA ARISSYA BINTI MOHD ZAIDI | [aarissy] | [Insert link] |
+NUR AULIA ARISSYA BINTI MOHD ZAIDI | [aarissy] | [https://github.com/aarissy/mns-website/commits/main/?author=aarissy] |
 
-NUR ALEEYA ADDINI BINTI ABDULLAH   | [ardeene]  | [Insert link] |
+NUR ALEEYA ADDINI BINTI ABDULLAH   | [ardeene]  | [https://github.com/aarissy/mns-website/commits/main/?author=ardeene] |
 
-NORHARIESYA AMANI BINTI CHE DAN    | [hrsyaaa]  | [Insert link] |
+NORHARIESYA AMANI BINTI CHE DAN    | [hrsyaaa]  | [https://github.com/aarissy/mns-website/commits/main/?author=hrsyaaa] |
 
-NUR IZZATI BINTI ROSENAN           | [zatirsn]  | [Insert link] |
+NUR IZZATI BINTI ROSENAN           | [zatirsn]  | [https://github.com/aarissy/mns-website/commits/main/?author=zatirsn] |
 
-NURUL AMIRAH BINTI YAHAYA          | [luvyraa]  | [Insert link] |
+NURUL AMIRAH BINTI YAHAYA          | [luvyraa]  | [https://github.com/aarissy/mns-website/commits/main/?author=luvyraa] |
 
 ## 4. Website Pages and Features
 
